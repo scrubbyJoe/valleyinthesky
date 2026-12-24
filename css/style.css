@@ -1,0 +1,29 @@
+html {
+}
+
+body {
+	display: flex;
+	flex-direction: row;
+	width: 70%;
+	height: 100%;
+	margin: auto;
+	border-style: solid;
+}
+
+body > * {
+	margin: 10px;
+}
+
+/* Nav border */
+#sidebarTable, #sidebarTable th, #sidebarTable td, #sidebarTable img {
+	border-style: solid;
+	border-collapse: collapse;
+}
+
+#sidebarTable th {
+	font-size: 2.5em;
+}
+
+#sidebarTable a {
+	font-size: 2.5em;
+}
