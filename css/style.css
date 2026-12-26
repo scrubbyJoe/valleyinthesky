@@ -5,15 +5,21 @@ body {
 	display: flex;
 	flex-direction: row;
 	width: 70%;
-	height: 100%;
+	height: 100vh;
 	margin: auto;
-	border-style: solid;
+	border-left-style: solid;
+	border-right-style: solid;
 }
 
 body > * {
 	margin: 5px;
 }
 
+main {
+	overflow: auto;
+}
+
+/* Home page */
 #profile {
 	display: flex;
 	flex-direction: row;
@@ -33,11 +39,27 @@ body > * {
 	width: 50%;
 }
 
-/* Nav border */
-#sidebarTable, #sidebarTable th, #sidebarTable td, #sidebarTable img {
+/* Music page */
+#musicTable, #musicTable th, #musicTable td {
 	border-style: solid;
-	border-width: 5px;
+	border-width: 1px;
 	border-collapse: collapse;
+
+}
+
+#musicTable td {
+	padding: 5px;
+}
+
+#longAssTracklist {
+	columns: 2;
+}
+
+/* Sidebar nav */
+#sidebar {
+	position: sticky;
+	top: 5px;
+	align-self: start;
 }
 
 #sidebarTable th {
@@ -48,6 +70,14 @@ body > * {
 	font-size: 2.5em;
 }
 
+/* Sidebar border */
+#sidebarTable, #sidebarTable th, #sidebarTable td {
+	border-style: solid;
+	border-width: 5px;
+	border-collapse: collapse;
+}
+
+/* Responsive design */
 @media screen and (width < 1380px)
 {
 	#profile
