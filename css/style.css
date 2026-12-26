@@ -19,40 +19,11 @@ main {
 	overflow: auto;
 }
 
-/* Home page */
-#profile {
-	display: flex;
-	flex-direction: row;
-	overflow: auto;
-}
-
-#profile > * {
-	margin: 10px;
-}
-
-#intro {
-	display: flex;
-	flex-direction: column;
-}
-
-#instaEmbed {
-	width: 50%;
-}
-
-/* Music page */
-#musicTable, #musicTable th, #musicTable td {
-	border-style: solid;
-	border-width: 1px;
-	border-collapse: collapse;
-
-}
-
-#musicTable td {
-	padding: 5px;
-}
-
-#longAssTracklist {
-	columns: 2;
+h5 {
+	margin-top: 5px;
+	margin-bottom: 10px;
+	font-weight: normal;
+	color: grey;
 }
 
 /* Sidebar nav */
@@ -92,4 +63,52 @@ main {
 	{
 		width: 100%;
 	}
+}
+
+/* Home page */
+#profile {
+	display: flex;
+	flex-direction: row;
+	overflow: auto;
+}
+
+#profile > * {
+	margin: 10px;
+}
+
+#intro {
+	display: flex;
+	flex-direction: column;
+}
+
+#instaEmbed {
+	width: 50%;
+}
+
+
+/* Music page */
+#musicTable, #musicTable th, #musicTable td {
+	border-style: solid;
+	border-width: 1px;
+	border-collapse: collapse;
+
+}
+
+#musicTable td {
+	padding: 5px;
+}
+
+#longAssTracklist {
+	columns: 2;
+}
+
+/* Blog page */
+.blogArticle {
+	padding: 5px;
+	border-style: solid;
+}
+
+.blogArticle > h2 {
+	margin-top: 10px;
+	margin-bottom: 5px;
 }
