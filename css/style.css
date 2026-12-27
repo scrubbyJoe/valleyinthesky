@@ -33,6 +33,10 @@ h5 {
 	align-self: start;
 }
 
+#sidebarTable {
+	max-width: 30%;
+}
+
 #sidebarTable th {
 	font-size: 2.5em;
 }
