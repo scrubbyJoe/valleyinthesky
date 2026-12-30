@@ -1,4 +1,6 @@
 html {
+	background-image: url('/assets/vits-bg.png');
+	background-size: 100px;
 }
 
 body {
@@ -9,6 +11,7 @@ body {
 	margin: auto;
 	border-left-style: solid;
 	border-right-style: solid;
+	background-color: white;
 }
 
 body > * {
